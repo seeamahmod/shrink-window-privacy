@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrink Window – Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Shrink Window Chrome extension. It collects nothing.">
+<link rel="icon" href="icon128.png">
+<style>
+  :root { --bg: #ffffff; --fg: #1d2420; --muted: #5d6b63; --line: #e2e8e4; --accent: #1f8f57; --chip: #f2f6f3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141716; --fg: #e6ece8; --muted: #9aa8a0; --line: #2a302d; --accent: #34c77b; --chip: #1c201e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 48px; height: 48px; }
+  header b { font-size: 20px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 24px 0 4px; letter-spacing: -.5px; }
+  .date { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  a { color: var(--accent); }
+  .big { background: var(--chip); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .table { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon128.png" alt=""><b>Shrink Window</b></header>
+  <h1>Privacy Policy</h1>
+  <p class="date">Last updated: November 26, 2026</p>
+
+  <p>Shrink Window is a browser extension that shows your window and viewport size and lets you view pages at other screen sizes.</p>
+
+  <h2>What it collects</h2>
+  <p class="big"><strong>Nothing.</strong> The extension does not collect, store, sell or share any personal data, browsing history, page content or usage data. It has no server and sends nothing to the developer or anyone else.</p>
+
+  <h2>What stays on your computer</h2>
+  <ul>
+    <li>Your choices (<strong>Vertical / Horizontal</strong>, Folded / Unfolded, Browser / App and which browser), saved in your browser's extension storage.</li>
+    <li>While you use a tablet, phone or foldable size: the address of the page you're viewing (so <strong>Reset</strong> can take you back) and the page's background color. These are kept only in the browser's temporary session storage and are cleared when you press Reset, leave the page, close the tab or close the browser.</li>
+  </ul>
+
+  <h2>How permissions are used</h2>
+  <div class="table">
+  <table>
+    <tr><th>Permission</th><th>Used for</th></tr>
+    <tr><td>Storage</td><td>Remembering your choices: Vertical / Horizontal, Folded / Unfolded, Browser / App and which browsers.</td></tr>
+    <tr><td>Scripting</td><td>Loading a small helper into pages only while a tablet or phone size is showing, and into already-open tabs after an update.</td></tr>
+    <tr><td>Read and change data on all sites</td><td>Measuring the page's viewport size, taking a screenshot of the visible tab to pick a matching background color (the image never leaves your browser and isn't saved), and showing the page at tablet and phone sizes.</td></tr>
+    <tr><td>Network request rules</td><td>Only for the tab showing a tablet or phone size: sending that device's browser identity and letting the page load inside the extension's view. Removed as soon as you press Reset or leave.</td></tr>
+  </table>
+  </div>
+
+  <h2>Third parties</h2>
+  <p>None. The extension contains no analytics, ads or third-party code.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: open an issue at <a href="https://github.com/seeamahmod/shrink-window-privacy/issues">github.com/seeamahmod/shrink-window-privacy/issues</a>.</p>
+
+  <footer>Shrink Window on the <a href="https://chromewebstore.google.com/detail/shrink-window/bjkiaddacbmekgmdhkhmkcofcageepcp">Chrome Web Store</a> · © 2026 Seeam Ahmod</footer>
+</main>
+</body>
+</html>
